@@ -1,0 +1,88 @@
+{
+  "title": "AI 每日简报",
+  "date": "2026-03-20",
+  "brandName": "News Poster Generator",
+  "brandUrl": "https://clawhub.ai",
+  "items": [
+    {
+      "rank": 1,
+      "title": "OpenAI 发布 GPT-5：多模态能力大幅提升",
+      "url": "https://techcrunch.com/2026/03/20/openai-gpt5",
+      "summary": "OpenAI 正式发布 GPT-5 模型，在推理能力和多模态理解方面实现重大突破，支持实时视频分析。",
+      "source": "TechCrunch",
+      "engagement": "45K likes"
+    },
+    {
+      "rank": 2,
+      "title": "Google DeepMind 推出新一代 AlphaFold：蛋白质设计新时代",
+      "url": "https://nature.com/articles/alphafold3",
+      "summary": "AlphaFold 3 不仅能预测蛋白质结构，还能从头设计全新蛋白质，有望加速药物研发。",
+      "source": "Nature",
+      "engagement": "32K likes"
+    },
+    {
+      "rank": 3,
+      "title": "苹果 WWDC 2026 预告：AI 将深度整合 iOS 20",
+      "url": "https://theverge.com/2026/3/20/wwdc-2026",
+      "summary": "Apple 宣布 WWDC 主题为「Intelligence Everywhere」，Siri 将获得重大升级，支持多轮对话。",
+      "source": "The Verge",
+      "engagement": "28K likes"
+    },
+    {
+      "rank": 4,
+      "title": "特斯拉 Optimus 机器人进入工厂实测阶段",
+      "url": "https://reuters.com/technology/tesla-optimus",
+      "summary": "Elon Musk 宣布 Optimus 人形机器人已在弗里蒙特工厂执行装配任务，计划 2027 年量产。",
+      "source": "Reuters",
+      "engagement": "22K likes"
+    },
+    {
+      "rank": 5,
+      "title": "欧盟 AI 法案正式生效：全球最严 AI 监管框架落地",
+      "url": "https://ft.com/content/eu-ai-act",
+      "summary": "EU AI Act 全面实施，高风险 AI 系统需通过合规审查，违规罚款最高可达全球营收 7%。",
+      "source": "Financial Times",
+      "engagement": "18K likes"
+    },
+    {
+      "rank": 6,
+      "title": "Meta 开源 Llama 4：400B 参数模型免费可用",
+      "url": "https://venturebeat.com/ai/meta-llama-4",
+      "summary": "Meta 发布 Llama 4 系列模型，最大版本 400B 参数，在多项基准测试中超越 GPT-4o。",
+      "source": "VentureBeat",
+      "engagement": "15K likes"
+    },
+    {
+      "rank": 7,
+      "title": "英伟达发布 Blackwell Ultra：AI 算力再翻倍",
+      "url": "https://anandtech.com/nvidia-blackwell-ultra",
+      "summary": "NVIDIA Blackwell Ultra GPU 发布，单卡推理性能较上代提升 2.5 倍，功耗仅增加 15%。",
+      "source": "AnandTech",
+      "engagement": "12K likes"
+    },
+    {
+      "rank": 8,
+      "title": "中国第三代自主大模型通过图灵测试",
+      "url": "https://stdaily.com/ai-turing-test",
+      "summary": "由国内团队研发的新一代大模型在盲测中首次通过图灵测试，引发学术界广泛讨论。",
+      "source": "科技日报",
+      "engagement": "10K likes"
+    },
+    {
+      "rank": 9,
+      "title": "Anthropic Claude 获 50 亿美元融资",
+      "url": "https://bloomberg.com/news/anthropic-funding",
+      "summary": "Anthropic 完成新一轮融资，估值达 600 亿美元，资金将用于下一代模型训练基础设施。",
+      "source": "Bloomberg",
+      "engagement": "8K likes"
+    },
+    {
+      "rank": 10,
+      "title": "全球首个 AI 生成电影获戛纳提名",
+      "url": "https://variety.com/2026/film/ai-cannes",
+      "summary": "一部完全由 AI 编剧、AI 生成画面的长片电影入围戛纳电影节，引发关于 AI 创意的讨论。",
+      "source": "Variety",
+      "engagement": "6K likes"
+    }
+  ]
+}
